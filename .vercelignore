@@ -1,0 +1,10 @@
+# Only the app is deployed: the client's source material and exports in the project root stay out of the upload.
+/Downloaded/
+/Signature Bespoke/
+/*.zip
+/*.blend
+/*.glb
+/*.png
+/dist/
+/node_modules/
+/.claude/

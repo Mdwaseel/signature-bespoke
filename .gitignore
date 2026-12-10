@@ -1,0 +1,15 @@
+node_modules
+dist
+.DS_Store
+tsconfig.tsbuildinfo
+.impeccable
+.claude
+.vercel
+
+# The client's raw material in the project root stays out of the repository (large originals; the web-ready copies live in public/).
+/Downloaded/
+/Signature Bespoke/
+/*.zip
+/*.glb
+/*.blend
+/*.png
