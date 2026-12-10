@@ -7,9 +7,8 @@ import { SplitLines } from '@/components/ui/split-lines'
 import { heroFilm } from '@/lib/content'
 
 /**
- * The hero is a cut. The suit of the House stands in the dark over the film,
- * with one headline set low on the left and the shears resting in the top
- * corner. As
+ * The hero is a cut. The film of the House plays under a dark veil with one
+ * headline set low on the left and the shears resting in the top corner. As
  * you scroll the shears travel the diagonal of the screen, snipping as they
  * go, and the veil is cut away along the line they leave, so the film shows
  * through in full.
@@ -82,18 +81,8 @@ export function Hero({ ready }: { ready: boolean }) {
       </div>
       <div className="grain absolute inset-0 z-10" />
 
-      {/* The veil over the film: the suit of the House standing in the dark, cut away along the diagonal to show the film beneath */}
-      <div data-veil className="absolute inset-0 z-20 overflow-hidden bg-green-950" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 0%)' }}>
-        <img
-          src="/images/black-suit.jpg"
-          alt=""
-          aria-hidden="true"
-          className="h-full w-full max-w-none object-cover object-[50%_50%] opacity-60 md:ml-[14%] md:w-[128%] md:opacity-100"
-          style={{ mixBlendMode: 'lighten', WebkitMaskImage: 'linear-gradient(to right, transparent 0%, #000 30%)', maskImage: 'linear-gradient(to right, transparent 0%, #000 30%)' }}
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-green-950 via-green-950/25 to-transparent" />
-        <div className="absolute inset-0 bg-gradient-to-r from-green-950/70 via-transparent to-transparent" />
-      </div>
+      {/* The veil over the film: darkest where the words sit, cut away along the diagonal */}
+      <div data-veil className="absolute inset-0 z-20 bg-gradient-to-t from-green-950 via-green-950/70 to-green-950/45" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%, 0% 0%)' }} />
 
       {/* The headline, set low on the left, and one line beneath it */}
       <div data-headline className="absolute inset-x-5 bottom-[9vh] z-30 md:inset-x-10 md:bottom-[11vh] md:right-[30vw]">
